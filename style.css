@@ -1,0 +1,38 @@
+td{
+    width:5em;
+    height:5em;
+    border:3px solid orangered;
+}
+table
+{
+   
+    position: fixed;
+}
+#container{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    
+}
+.safe{
+    background-image:url("https://wallpapers.com/images/high/neon-green-wrong-cross-symbol-pgvjw16oqhaqk6qm-2.png");
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+.store{
+    border-radius:5em;
+}
+@media(max-width:350px)
+{
+    td{
+        width:1em;
+        height:1em;
+    }
+    .store{
+        
+        border-radius:0.5em;
+    }
+
+}
